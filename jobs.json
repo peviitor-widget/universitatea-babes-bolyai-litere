@@ -1,5 +1,23 @@
 [
   {
+    "url": "https://www.iservices.ro/en/jobs/content-manager",
+    "title": "Content Manager",
+    "company": "ISERVICES S.R.L.",
+    "location": [
+      "Brașov",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.596Z",
+    "status": "scraped",
+    "tags": [
+      "comunicare scrisă",
+      "analiză stilistică"
+    ],
+    "matchPercentage": 84,
+    "reason": "Redactare și editare de conținut în română și engleză, potrivit competențelor filologice."
+  },
+  {
     "url": "https://eucom.ro/cariere/trainer-lingvistic",
     "title": "Trainer Lingvistic",
     "company": "EUCOM CORPORATE SOLUTIONS LANGUAGES S.R.L.",
@@ -11,10 +29,10 @@
     "status": "scraped",
     "tags": [
       "limbă străină",
-      "comunicare"
+      "predare"
     ],
-    "matchPercentage": 85,
-    "reason": "Trainerul lingvistic predă limbi și adaptează materialele, folosind direct comunicarea și limba străină, la nivel accesibil."
+    "matchPercentage": 65,
+    "reason": "Trainer de limbi străine, folosește competențele lingvistice și se încadrează în educație/formare."
   },
   {
     "url": "https://eucom.ro/cariere/evaluator-lingvistic",
@@ -27,61 +45,10 @@
     "date": "2026-11-29T21:16:40.548Z",
     "status": "scraped",
     "tags": [
-      "limbă străină",
-      "comunicare"
-    ],
-    "matchPercentage": 85,
-    "reason": "Evaluatorul lingvistic măsoară nivelul de limbă al candidaților și redactează rapoarte, competențe direct relevante."
-  },
-  {
-    "url": "https://www.jobdirect.ro/job/trainer-lingvistic-job-cu-cim-pentru-persoane-cu-dizabilitate",
-    "title": "Trainer lingvistic – job cu CIM, pentru persoane cu dizabilitate - Job Direct",
-    "company": "JOB DIRECT S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.548Z",
-    "status": "scraped",
-    "tags": [
-      "limbă străină",
-      "comunicare"
-    ],
-    "matchPercentage": 80,
-    "reason": "Trainer lingvistic pentru limbi străine și română, cu predare interactivă, deși postul este rezervat candidaților cu certificat de dizabilitate."
-  },
-  {
-    "url": "https://www.educatieprivata.ro/cariere/profesor-de-limba-engleza",
-    "title": "Profesor de limba engleză",
-    "company": "EDUCATIE PRIVATA SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.562Z",
-    "status": "scraped",
-    "tags": [
+      "evaluare lingvistică",
       "limbă străină"
     ],
-    "matchPercentage": 75,
-    "reason": "Postul de profesor de engleză intră în domeniul educației, nu impune experiență și valorifică direct competența într-o limbă străină modernă."
-  },
-  {
-    "url": "https://www.mirunette.ro/servicii-educationale/career-services/virtual-internship",
-    "title": "Virtual Internship",
-    "company": "MIRUNETTE EDUCATION SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.537Z",
-    "status": "scraped",
-    "tags": [
-      "limbă străină",
-      "comunicare scrisă"
-    ],
-    "matchPercentage": 70,
-    "reason": "Stagiul din educație combină orele de limba engleză cu experiență practică într-o companie britanică, folosind competența de limbă străină."
+    "matchPercentage": 65,
+    "reason": "Evaluator lingvistic, valorifică direct competențele de analiză a limbii și cunoașterea unei limbi străine."
   }
 ]
