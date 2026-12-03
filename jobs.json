@@ -12,27 +12,10 @@
     "status": "scraped",
     "tags": [
       "comunicare scrisă",
-      "analiză stilistică"
+      "editare"
     ],
-    "matchPercentage": 84,
-    "reason": "Redactare și editare de conținut în română și engleză, potrivit competențelor filologice."
-  },
-  {
-    "url": "https://eucom.ro/cariere/trainer-lingvistic",
-    "title": "Trainer Lingvistic",
-    "company": "EUCOM CORPORATE SOLUTIONS LANGUAGES S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.548Z",
-    "status": "scraped",
-    "tags": [
-      "limbă străină",
-      "predare"
-    ],
-    "matchPercentage": 65,
-    "reason": "Trainer de limbi străine, folosește competențele lingvistice și se încadrează în educație/formare."
+    "matchPercentage": 78,
+    "reason": "Content manager care cere redactare, editare și planificare de conținut în română și engleză, potrivit domeniului comunicare/editare."
   },
   {
     "url": "https://eucom.ro/cariere/evaluator-lingvistic",
@@ -45,10 +28,44 @@
     "date": "2026-11-29T21:16:40.548Z",
     "status": "scraped",
     "tags": [
-      "evaluare lingvistică",
+      "analiză lingvistică",
       "limbă străină"
     ],
-    "matchPercentage": 65,
-    "reason": "Evaluator lingvistic, valorifică direct competențele de analiză a limbii și cunoașterea unei limbi străine."
+    "matchPercentage": 70,
+    "reason": "Evaluarea nivelului lingvistic folosește direct competențele de analiză lingvistică și cunoașterea unei limbi străine."
+  },
+  {
+    "url": "https://eucom.ro/cariere/trainer-lingvistic",
+    "title": "Trainer Lingvistic",
+    "company": "EUCOM CORPORATE SOLUTIONS LANGUAGES S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.548Z",
+    "status": "scraped",
+    "tags": [
+      "comunicare orală",
+      "limbă străină"
+    ],
+    "matchPercentage": 68,
+    "reason": "Predarea de limbi străine valorifică competențele lingvistice și de comunicare, iar nivelul nu este restricționat la senior."
+  },
+  {
+    "url": "https://www.educatieprivata.ro/cariere/profesor-de-limba-engleza",
+    "title": "Profesor de limba engleză",
+    "company": "EDUCATIE PRIVATA SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.562Z",
+    "status": "scraped",
+    "tags": [
+      "limbă străină",
+      "comunicare orală"
+    ],
+    "matchPercentage": 62,
+    "reason": "Predare a limbii engleze în educație, potrivire parțială prin competența de limbă străină și comunicare orală."
   }
 ]
