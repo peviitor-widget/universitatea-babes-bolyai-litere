@@ -1,40 +1,5 @@
 [
   {
-    "url": "https://www.iservices.ro/en/jobs/content-manager",
-    "title": "Content Manager",
-    "company": "ISERVICES S.R.L.",
-    "location": [
-      "Brașov",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T20:57:48.596Z",
-    "status": "scraped",
-    "tags": [
-      "comunicare scrisă",
-      "editare"
-    ],
-    "matchPercentage": 78,
-    "reason": "Content manager care cere redactare, editare și planificare de conținut în română și engleză, potrivit domeniului comunicare/editare."
-  },
-  {
-    "url": "https://eucom.ro/cariere/evaluator-lingvistic",
-    "title": "Evaluator lingvistic",
-    "company": "EUCOM CORPORATE SOLUTIONS LANGUAGES S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.548Z",
-    "status": "scraped",
-    "tags": [
-      "analiză lingvistică",
-      "limbă străină"
-    ],
-    "matchPercentage": 70,
-    "reason": "Evaluarea nivelului lingvistic folosește direct competențele de analiză lingvistică și cunoașterea unei limbi străine."
-  },
-  {
     "url": "https://eucom.ro/cariere/trainer-lingvistic",
     "title": "Trainer Lingvistic",
     "company": "EUCOM CORPORATE SOLUTIONS LANGUAGES S.R.L.",
@@ -42,30 +7,30 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.548Z",
+    "date": "2026-12-03T17:59:32.073Z",
     "status": "scraped",
     "tags": [
-      "comunicare orală",
-      "limbă străină"
+      "Comunicare orală",
+      "Limbă străină"
     ],
-    "matchPercentage": 68,
-    "reason": "Predarea de limbi străine valorifică competențele lingvistice și de comunicare, iar nivelul nu este restricționat la senior."
+    "matchPercentage": 85,
+    "reason": "Rolul de trainer lingvistic se potrivește direct cu competențele de comunicare și predare a limbilor, la un nivel accesibil."
   },
   {
-    "url": "https://www.educatieprivata.ro/cariere/profesor-de-limba-engleza",
-    "title": "Profesor de limba engleză",
-    "company": "EDUCATIE PRIVATA SRL",
+    "url": "https://www.jobdirect.ro/job/trainer-lingvistic-job-cu-cim-pentru-persoane-cu-dizabilitate",
+    "title": "Trainer lingvistic – job cu CIM, pentru persoane cu dizabilitate - Job Direct",
+    "company": "JOB DIRECT S.R.L.",
     "location": [
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.562Z",
+    "date": "2026-12-03T17:59:32.070Z",
     "status": "scraped",
     "tags": [
-      "limbă străină",
-      "comunicare orală"
+      "Comunicare orală",
+      "Limbă străină"
     ],
-    "matchPercentage": 62,
-    "reason": "Predare a limbii engleze în educație, potrivire parțială prin competența de limbă străină și comunicare orală."
+    "matchPercentage": 85,
+    "reason": "Predarea limbilor străine se aliniază direct cu competențele lingvistice și de comunicare ale profilului."
   }
 ]
