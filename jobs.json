@@ -1,5 +1,22 @@
 [
   {
+    "url": "https://eucom.ro/cariere/evaluator-lingvistic",
+    "title": "Evaluator lingvistic",
+    "company": "EUCOM CORPORATE SOLUTIONS LANGUAGES S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.073Z",
+    "status": "scraped",
+    "tags": [
+      "Analiză lingvistică",
+      "Limbi străine"
+    ],
+    "matchPercentage": 85,
+    "reason": "Evaluator lingvistic, sarcină directă de analiză și evaluare a limbii, nivel compatibil cu junior/mid."
+  },
+  {
     "url": "https://eucom.ro/cariere/trainer-lingvistic",
     "title": "Trainer Lingvistic",
     "company": "EUCOM CORPORATE SOLUTIONS LANGUAGES S.R.L.",
@@ -10,11 +27,29 @@
     "date": "2026-12-03T17:59:32.073Z",
     "status": "scraped",
     "tags": [
-      "Comunicare orală",
-      "Limbă străină"
+      "Limbi străine",
+      "Comunicare orală"
     ],
-    "matchPercentage": 85,
-    "reason": "Rolul de trainer lingvistic se potrivește direct cu competențele de comunicare și predare a limbilor, la un nivel accesibil."
+    "matchPercentage": 80,
+    "reason": "Trainer lingvistic în educație și limbi străine, folosește direct comunicarea orală și competențele lingvistice."
+  },
+  {
+    "url": "https://www.iservices.ro/en/jobs/content-manager",
+    "title": "Content Manager",
+    "company": "ISERVICES S.R.L.",
+    "location": [
+      "Brașov",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T18:52:06.445Z",
+    "status": "scraped",
+    "tags": [
+      "comunicare scrisă",
+      "analiză stilistică"
+    ],
+    "matchPercentage": 78,
+    "reason": "Redactarea de conținut web, social media și copy necesită direct competențe de comunicare scrisă și analiză stilistică în română și engleză, iar nivelul nu este explicit senior."
   },
   {
     "url": "https://www.jobdirect.ro/job/trainer-lingvistic-job-cu-cim-pentru-persoane-cu-dizabilitate",
@@ -27,10 +62,10 @@
     "date": "2026-12-03T17:59:32.070Z",
     "status": "scraped",
     "tags": [
-      "Comunicare orală",
-      "Limbă străină"
+      "limbă străină",
+      "comunicare orală"
     ],
-    "matchPercentage": 85,
-    "reason": "Predarea limbilor străine se aliniază direct cu competențele lingvistice și de comunicare ale profilului."
+    "matchPercentage": 70,
+    "reason": "Predarea unei limbi se încadrează în educație/formare și valorifică direct competențele lingvistice la nivel entry, deși e condiționată de certificat de dizabilitate și nivel C1-C2."
   }
 ]
